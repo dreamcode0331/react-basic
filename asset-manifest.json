@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/react-basic/react-app/static/css/main.f94b886d.css",
-    "main.js": "/react-basic/react-app/static/js/main.bd413e14.js",
-    "static/js/453.71c876a1.chunk.js": "/react-basic/react-app/static/js/453.71c876a1.chunk.js",
-    "index.html": "/react-basic/react-app/index.html",
-    "main.f94b886d.css.map": "/react-basic/react-app/static/css/main.f94b886d.css.map",
-    "main.bd413e14.js.map": "/react-basic/react-app/static/js/main.bd413e14.js.map",
-    "453.71c876a1.chunk.js.map": "/react-basic/react-app/static/js/453.71c876a1.chunk.js.map"
+    "main.css": "/react-basic/static/css/main.f94b886d.css",
+    "main.js": "/react-basic/static/js/main.6d907342.js",
+    "static/js/453.71c876a1.chunk.js": "/react-basic/static/js/453.71c876a1.chunk.js",
+    "index.html": "/react-basic/index.html",
+    "main.f94b886d.css.map": "/react-basic/static/css/main.f94b886d.css.map",
+    "main.6d907342.js.map": "/react-basic/static/js/main.6d907342.js.map",
+    "453.71c876a1.chunk.js.map": "/react-basic/static/js/453.71c876a1.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f94b886d.css",
-    "static/js/main.bd413e14.js"
+    "static/js/main.6d907342.js"
   ]
 }
